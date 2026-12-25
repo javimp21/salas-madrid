@@ -1,0 +1,604 @@
+{
+ "salas": [
+  {
+   "id": "sol",
+   "nombre": "Sala El Sol",
+   "corto": "El Sol",
+   "direccion": "Calle de los Jardines, 3",
+   "barrio": "Sol",
+   "alias": [
+    "Sala Sol",
+    "El Sol"
+   ],
+   "agenda": "https://salaelsol.com/agenda/",
+   "tipo": "club",
+   "interior": true,
+   "enlaces": [
+    [
+     "Cómo es la sala",
+     "https://salaelsol.com/la-sala/"
+    ]
+   ],
+   "xy": [
+    178.4,
+    235.9
+   ],
+   "estaciones": [
+    "Gran Vía",
+    "Sevilla",
+    "Sol"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.701607,
+    40.419005
+   ],
+   "z": 60.7,
+   "rumbo": 180.3
+  },
+  {
+   "id": "clamores",
+   "nombre": "Sala Clamores",
+   "corto": "Clamores",
+   "direccion": "Calle de Alburquerque, 14",
+   "barrio": "Trafalgar",
+   "alias": [
+    "Clamores Jazz"
+   ],
+   "agenda": "https://www.salaclamores.es/livemusic",
+   "tipo": "jazz",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    249.5,
+    1588.9
+   ],
+   "estaciones": [
+    "Bilbao",
+    "Quevedo",
+    "San Bernardo"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.700882,
+    40.431125
+   ],
+   "z": 72.3,
+   "rumbo": 342.1
+  },
+  {
+   "id": "palma",
+   "nombre": "Café La Palma",
+   "corto": "La Palma",
+   "direccion": "Calle de la Palma, 62",
+   "barrio": "Malasaña",
+   "alias": [
+    "Cafe La Palma",
+    "La Palma"
+   ],
+   "agenda": "https://cafelapalma.com/agenda-de-conciertos/",
+   "tipo": "cafe",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    -362.6,
+    1107.4
+   ],
+   "estaciones": [
+    "Noviciado",
+    "San Bernardo",
+    "Plaza de España"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.70808,
+    40.426805
+   ],
+   "z": 55.4,
+   "rumbo": 188.1
+  },
+  {
+   "id": "libertad",
+   "nombre": "Café Libertad 8",
+   "corto": "Libertad 8",
+   "direccion": "Calle de la Libertad, 8",
+   "barrio": "Chueca",
+   "alias": [
+    "Libertad ocho"
+   ],
+   "agenda": "https://libertad8cafe.es/eventos/",
+   "tipo": "cafe",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    541.0,
+    426.0
+   ],
+   "estaciones": [
+    "Chueca",
+    "Banco de España",
+    "Gran Vía"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.697332,
+    40.420705
+   ],
+   "z": 53.4,
+   "rumbo": 272.3
+  },
+  {
+   "id": "funhouse",
+   "nombre": "Fun House",
+   "corto": "Fun House",
+   "direccion": "Calle de Palafox, 8",
+   "barrio": "Trafalgar",
+   "alias": [
+    "Funhouse Music Bar"
+   ],
+   "agenda": "https://www.funhousemusicbar.com/",
+   "tipo": "rock",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    223.4,
+    1610.3
+   ],
+   "estaciones": [
+    "Bilbao",
+    "Quevedo",
+    "San Bernardo"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.701153,
+    40.431359
+   ],
+   "z": 72.6,
+   "rumbo": 253.6
+  },
+  {
+   "id": "honky",
+   "nombre": "Honky Tonk",
+   "corto": "Honky Tonk",
+   "direccion": "Calle de Covarrubias, 24",
+   "barrio": "Almagro",
+   "alias": [
+    "Club Honky",
+    "Honky"
+   ],
+   "agenda": "https://clubhonky.com/programacion/",
+   "tipo": "rock",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    524.3,
+    1479.7
+   ],
+   "estaciones": [
+    "Alonso Martínez",
+    "Bilbao",
+    "Tribunal"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.69761,
+    40.4302
+   ],
+   "z": 75.1,
+   "rumbo": 254.0
+  },
+  {
+   "id": "siroco",
+   "nombre": "Siroco",
+   "corto": "Siroco",
+   "direccion": "Calle de San Dimas, 3",
+   "barrio": "Malasaña",
+   "alias": [
+    "Sala Siroco"
+   ],
+   "agenda": "https://siroco.es/agenda/",
+   "tipo": "club",
+   "interior": true,
+   "enlaces": [
+    [
+     "Cómo es la sala",
+     "https://siroco.es/la-sala/"
+    ]
+   ],
+   "xy": [
+    -333.1,
+    1120.2
+   ],
+   "estaciones": [
+    "Noviciado",
+    "San Bernardo",
+    "Plaza de España"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.707746,
+    40.426897
+   ],
+   "z": 55.6,
+   "rumbo": 106.6
+  },
+  {
+   "id": "moby",
+   "nombre": "Moby Dick Club",
+   "corto": "Moby Dick",
+   "direccion": "Avenida de Brasil, 5",
+   "barrio": "Cuatro Torres · Azca",
+   "alias": [
+    "Moby Dick"
+   ],
+   "agenda": "https://www.mobydickclub.com/programacion.php",
+   "tipo": "club",
+   "interior": true,
+   "enlaces": [],
+   "xy": [
+    856.8,
+    4174.5
+   ],
+   "estaciones": [
+    "Santiago Bernabéu",
+    "Cuzco",
+    "Estrecho"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.693995,
+    40.454492
+   ],
+   "z": 99.7,
+   "rumbo": 94.3
+  },
+  {
+   "id": "riviera",
+   "nombre": "La Riviera",
+   "corto": "La Riviera",
+   "direccion": "Paseo Bajo de la Virgen del Puerto, s/n",
+   "barrio": "Madrid Río",
+   "alias": [
+    "Sala Riviera",
+    "Riviera"
+   ],
+   "agenda": "https://salariviera.com/conciertos/",
+   "tipo": "gran",
+   "interior": true,
+   "enlaces": [
+    [
+     "Galería oficial",
+     "https://salariviera.com/galeria/"
+    ]
+   ],
+   "xy": [
+    -1546.6,
+    -414.4
+   ],
+   "estaciones": [
+    "Puerta del Ángel"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.72182,
+    40.41298
+   ],
+   "z": -19.9,
+   "rumbo": 88.9
+  },
+  {
+   "id": "arena",
+   "nombre": "Movistar Arena",
+   "corto": "Movistar Arena",
+   "direccion": "Avenida de Felipe II, s/n",
+   "barrio": "Goya",
+   "alias": [
+    "WiZink Center",
+    "Wi Zink",
+    "Palacio de los Deportes",
+    "Palacio de Deportes de la Comunidad de Madrid",
+    "Barclaycard Center"
+   ],
+   "agenda": "https://www.movistararena.es/programacion/",
+   "tipo": "arena",
+   "interior": true,
+   "enlaces": [
+    [
+     "Vista oficial por butaca",
+     "https://www.movistararena.es/recinto/vista-virtual-3d/"
+    ]
+   ],
+   "xy": [
+    2655.1,
+    764.1
+   ],
+   "estaciones": [
+    "Goya",
+    "O'Donnell",
+    "Manuel Becerra"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.67256,
+    40.4239
+   ],
+   "z": 75.0,
+   "rumbo": 278.4
+  },
+  {
+   "id": "tempo",
+   "nombre": "Tempo Club",
+   "corto": "Tempo",
+   "direccion": "Calle del Duque de Osuna, 8",
+   "barrio": "Conde Duque",
+   "alias": [
+    "Tempo Audiophile Club"
+   ],
+   "agenda": "https://tempoclub.es/conciertos/",
+   "tipo": "cafe",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    -690.5,
+    946.2
+   ],
+   "estaciones": [
+    "Ventura Rodríguez",
+    "Plaza de España",
+    "Noviciado"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.711899,
+    40.425301
+   ],
+   "z": 48.8,
+   "rumbo": 258.5
+  },
+  {
+   "id": "wurlitzer",
+   "nombre": "Wurlitzer Ballroom",
+   "corto": "Wurlitzer",
+   "direccion": "Calle de las Tres Cruces, 12",
+   "barrio": "Sol",
+   "alias": [
+    "Wurli",
+    "Wurlitzer"
+   ],
+   "agenda": "https://wurlitzerballroom.com/agenda",
+   "tipo": "rock",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    100.5,
+    322.8
+   ],
+   "estaciones": [
+    "Gran Vía",
+    "Callao",
+    "Sevilla"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.702498,
+    40.419724
+   ],
+   "z": 62.0,
+   "rumbo": 300.4
+  },
+  {
+   "id": "barracudas",
+   "nombre": "Barracudas Rock Bar",
+   "corto": "Barracudas",
+   "direccion": "Calle de Brescia, 19",
+   "barrio": "Guindalera",
+   "alias": [
+    "Barracudas"
+   ],
+   "agenda": "https://barracudasrockbar.com/conciertos/",
+   "tipo": "rock",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    3530.4,
+    2199.4
+   ],
+   "estaciones": [
+    "Parque de las Avenidas",
+    "Ventas",
+    "El Carmen"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.662269,
+    40.436737
+   ],
+   "z": 68.2,
+   "rumbo": 359.4
+  },
+  {
+   "id": "cadavra",
+   "nombre": "Cadavra Club",
+   "corto": "Cadavra",
+   "direccion": "Calle del Caballero de Gracia, 10",
+   "barrio": "Sol",
+   "alias": [
+    "Cadavra"
+   ],
+   "agenda": "https://cadavraclub.com/",
+   "tipo": "club",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    247.0,
+    290.3
+   ],
+   "estaciones": [
+    "Gran Vía",
+    "Sevilla",
+    "Sol"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.700816,
+    40.41942
+   ],
+   "z": 59.7,
+   "rumbo": 14.2
+  },
+  {
+   "id": "clararey",
+   "nombre": "Clara del Rey · Museo ABC",
+   "corto": "Clara del Rey",
+   "direccion": "Calle de Amaniel, 29",
+   "barrio": "Conde Duque",
+   "alias": [
+    "Museo ABC",
+    "Centro Cultural Clara del Rey"
+   ],
+   "agenda": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "tipo": "municipal",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    -485.5,
+    1180.9
+   ],
+   "estaciones": [
+    "Ventura Rodríguez",
+    "Noviciado",
+    "San Bernardo"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.709538,
+    40.427413
+   ],
+   "z": 62.3,
+   "rumbo": 85.1
+  },
+  {
+   "id": "espinos",
+   "nombre": "Biblioteca Musical Víctor Espinós",
+   "corto": "Víctor Espinós",
+   "direccion": "Calle del Conde Duque, 9",
+   "barrio": "Conde Duque",
+   "alias": [
+    "Biblioteca Musical",
+    "Conde Duque"
+   ],
+   "agenda": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "tipo": "municipal",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    -576.1,
+    1175.2
+   ],
+   "estaciones": [
+    "Ventura Rodríguez",
+    "Noviciado",
+    "Plaza de España"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.710612,
+    40.427378
+   ],
+   "z": 60.6,
+   "rumbo": 117.1
+  },
+  {
+   "id": "arganzuela",
+   "nombre": "CDI Arganzuela Ángel del Río",
+   "corto": "CDI Arganzuela",
+   "direccion": "Calle de Canarias, 17",
+   "barrio": "Palos de Moguer",
+   "alias": [
+    "Centro Dotacional Integrado Arganzuela",
+    "Ángel del Río"
+   ],
+   "agenda": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "tipo": "municipal",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    684.8,
+    -1608.1
+   ],
+   "estaciones": [
+    "Palos de la Frontera",
+    "Delicias",
+    "Embajadores"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.695488,
+    40.402205
+   ],
+   "z": 2.0,
+   "rumbo": 185.4
+  },
+  {
+   "id": "buenavista",
+   "nombre": "Centro Cultural Buenavista",
+   "corto": "Buenavista",
+   "direccion": "Avenida de los Toreros, 5",
+   "barrio": "Guindalera",
+   "alias": [
+    "CC Buenavista"
+   ],
+   "agenda": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "tipo": "municipal",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    2794.2,
+    1661.8
+   ],
+   "estaciones": [
+    "Diego de León",
+    "Manuel Becerra",
+    "Lista"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.670905,
+    40.432
+   ],
+   "z": 84.8,
+   "rumbo": 172.0
+  },
+  {
+   "id": "pardobazan",
+   "nombre": "Centro Cultural Emilia Pardo Bazán",
+   "corto": "Emilia Pardo Bazán",
+   "direccion": "Calle de Goya, 1",
+   "barrio": "Recoletos",
+   "alias": [
+    "CC Emilia Pardo Bazán"
+   ],
+   "agenda": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "tipo": "municipal",
+   "interior": false,
+   "enlaces": [],
+   "xy": [
+    1194.4,
+    984.8
+   ],
+   "estaciones": [
+    "Colón",
+    "Serrano",
+    "Alonso Martínez"
+   ],
+   "verificado": null,
+   "geo": [
+    -3.689602,
+    40.425858
+   ],
+   "z": 54.5,
+   "rumbo": 146.2
+  }
+ ]
+}

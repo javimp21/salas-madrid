@@ -1,0 +1,188 @@
+{
+ "fuentes": [
+  {
+   "id": "sol",
+   "nombre": "Sala El Sol",
+   "url": "https://salaelsol.com/agenda/",
+   "salas": [
+    "sol"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "clamores",
+   "nombre": "Sala Clamores",
+   "url": "https://salaclamores.es/livemusic",
+   "salas": [
+    "clamores"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 13
+  },
+  {
+   "id": "palma",
+   "nombre": "Café La Palma",
+   "url": "https://cafelapalma.com/agenda-de-conciertos/",
+   "salas": [
+    "palma"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "libertad",
+   "nombre": "Libertad 8",
+   "url": "https://libertad8cafe.es/eventos/",
+   "salas": [
+    "libertad"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:14:26Z",
+   "motivo": null,
+   "eventos": 9
+  },
+  {
+   "id": "funhouse",
+   "nombre": "Fun House",
+   "url": "https://www.funhousemusicbar.com/",
+   "salas": [
+    "funhouse"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 10
+  },
+  {
+   "id": "honky",
+   "nombre": "Honky Tonk",
+   "url": "https://clubhonky.com/programacion/",
+   "salas": [
+    "honky"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 8
+  },
+  {
+   "id": "siroco",
+   "nombre": "Siroco",
+   "url": "https://siroco.es/agenda/",
+   "salas": [
+    "siroco"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 5
+  },
+  {
+   "id": "moby",
+   "nombre": "Moby Dick Club",
+   "url": "https://mobydickclub.com/programacion.php",
+   "salas": [
+    "moby"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "riviera",
+   "nombre": "La Riviera",
+   "url": "https://salariviera.com/conciertos/",
+   "salas": [
+    "riviera"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:14:26Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "arena",
+   "nombre": "Movistar Arena",
+   "url": "https://www.movistararena.es/programacion/",
+   "salas": [
+    "arena"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:09:12Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "tempo",
+   "nombre": "Tempo Club",
+   "url": "https://tempoclub.es/conciertos/",
+   "salas": [
+    "tempo"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:17:26Z",
+   "motivo": null,
+   "eventos": 14
+  },
+  {
+   "id": "wurlitzer",
+   "nombre": "Wurlitzer Ballroom",
+   "url": "https://wurlitzerballroom.com/agenda",
+   "salas": [
+    "wurlitzer"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:09:12Z",
+   "motivo": null,
+   "eventos": 7
+  },
+  {
+   "id": "barracudas",
+   "nombre": "Barracudas Rock Bar",
+   "url": "https://barracudasrockbar.com/conciertos/",
+   "salas": [
+    "barracudas"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:09:12Z",
+   "motivo": null,
+   "eventos": 5
+  },
+  {
+   "id": "cadavra",
+   "nombre": "Cadavra Club",
+   "url": "https://cadavraclub.com/",
+   "salas": [
+    "cadavra"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:09:12Z",
+   "motivo": null,
+   "eventos": 11
+  },
+  {
+   "id": "municipal",
+   "nombre": "Agenda municipal · datos.madrid.es",
+   "url": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+   "salas": [
+    "clararey",
+    "espinos",
+    "arganzuela",
+    "buenavista",
+    "pardobazan"
+   ],
+   "ok": true,
+   "leido": "2026-12-25T10:13:54Z",
+   "motivo": null,
+   "eventos": 4
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" data-tema="cobre">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Desvelo Madrid · Conciertos y último metro</title>
+<meta name="description" content="Quién toca esta noche en Madrid y hasta qué hora puedes quedarte para coger el último metro.">
+<meta name="theme-color" content="#0b101a">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script>try{document.documentElement.dataset.tema=JSON.parse(localStorage.getItem('desvelo:tema'))||'cobre'}catch{}</script>
+</head>
+<body data-vista="mapa">
+<a class="salto" href="#mapa">Saltar al mapa</a>
+
+<main id="mapa" tabindex="-1" aria-label="Mapa de Madrid">
+  <canvas id="lienzo" aria-hidden="true"></canvas>
+  <canvas id="trazos" aria-hidden="true"></canvas>
+  <div id="rotulos" aria-hidden="true"></div>
+  <div id="pines" role="group" aria-label="Salas en el mapa"></div>
+</main>
+
+<section id="escena" hidden aria-label="Vista de la sala"></section>
+
+<header id="cabecera">
+  <a class="marca" href="./" aria-label="Desvelo Madrid, ver el mapa">
+    <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M4.6 10.5 3.4 16M10.2 6 7.6 19.5M16 2 11.6 24M21 7l-2.4 12.6M25.8 10.8 24.8 16"/></svg>
+    <b>DESVELO</b><span>MADRID</span>
+  </a>
+  <div id="buscador"></div>
+  <nav id="capsula" aria-label="Vistas"></nav>
+</header>
+
+<section id="lista" hidden aria-label="Conciertos"></section>
+<div id="mandos" role="group" aria-label="Controles del mapa"></div>
+<div id="capas"></div>
+<div id="reloj" role="group" aria-label="Hora del mapa"></div>
+<p id="creditos"></p>
+<aside id="panel" hidden></aside>
+<div id="emergentes"></div>
+<p id="anuncio" class="oculto" role="status" aria-live="polite"></p>
+<noscript><p class="sinjs">Desvelo necesita JavaScript para mostrar el mapa y la agenda.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

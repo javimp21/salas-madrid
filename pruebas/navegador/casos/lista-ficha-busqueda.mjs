@@ -1,0 +1,10 @@
+export default async ({ abrir, ok, quieto }) => {
+  // Lista → concierto → simulador → atrás conserva scroll y foco
+  const p = await abrir('?vista=lista', 1440, 900); ok('la lista no pide ciudad ni 3D', !p.pet.some((u) => /ciudad|escena|gl\/motor/.test(u)), p.pet.filter((u) => /ciudad|escena|gl/.test(u)));
+  const filas = await p.locator('.fila').count(); ok('hay filas', filas > 5, filas); await p.evaluate(() => { document.querySelector('#lista').scrollTop = 500; }); await p.waitForTimeout(100); const s0 = await p.evaluate(() => document.querySelector('#lista').scrollTop); const t = p.locator('.fila').nth(9); const id = await t.evaluate((e) => (e.querySelector('[data-foco]') || e).dataset.foco); await t.locator('button,a').first().click(); await quieto(p);
+  ok('abre la ficha', await p.locator('#panel').isVisible()); ok('dirección de concierto', /concierto=/.test(p.url()), p.url()); await p.screenshot({ path: 'lista-ficha-busqueda-ficha.png' }); await p.keyboard.press('Escape'); await quieto(p); const s1 = await p.evaluate(() => [document.querySelector('#lista').scrollTop, document.activeElement?.dataset?.foco]); ok('vuelve con scroll y foco', Math.abs(s1[0] - s0) < 4 && s1[1] === id, [s0, s1, id]);
+  // Filtros combinados y sin resultados
+  await p.fill('#buscador input', 'WiZink'); await p.waitForTimeout(400); await p.screenshot({ path: 'lista-ficha-busqueda-busca.png' }); const n = await p.evaluate(() => [desvelo.cuantos(), [...new Set([...document.querySelectorAll('.fila')].map((e) => e.textContent.match(/Movistar Arena/)?.[0]))]]); ok('WiZink encuentra solo el Arena', n[0] > 0 && n[1].length === 1 && n[1][0] === 'Movistar Arena', n);
+  await p.fill('#buscador input', 'zzzz'); await p.waitForTimeout(300); await p.screenshot({ path: 'lista-ficha-busqueda-nada.png' }); ok('sin resultados ofrece salida', /siguiente|quitar|borrar|otra/i.test(await p.locator('#lista').innerText()), (await p.locator('#lista').innerText()).slice(0, 300));
+  ok('sin errores', p.err.length === 0, p.err);
+};

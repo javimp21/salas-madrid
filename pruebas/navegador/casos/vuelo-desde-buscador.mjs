@@ -1,0 +1,7 @@
+// Vuelo ciudad → calle con animación y peso de cada entrada
+export default async ({ abrir, ok, quieto }) => {
+  const p = await abrir('', 760, 520, { real: true, reloj: '2026-12-25T20:00:00Z', ctx: { reducedMotion: 'no-preference' } });
+  const t = Date.now(); await p.evaluate(() => { window.pista = []; const id = setInterval(() => { const c = desvelo.mapa.camara; pista.push([Math.round(c.dist), document.body.dataset.vista]); if (document.body.dataset.vista === 'calle') clearInterval(id); }, 60); });
+  await p.keyboard.press('/'); await p.keyboard.type('riviera'); await p.waitForTimeout(300); await p.keyboard.press('ArrowDown'); await p.keyboard.press('Enter'); await p.waitForFunction(() => document.body.dataset.vista === 'calle', null, { timeout: 25000 }); await quieto(p); const v = await p.evaluate(() => pista); const ds = v.map((x) => x[0]);
+  ok('el vuelo baja de forma gradual', new Set(ds).size >= 3 && ds[ds.length - 1] < ds[0] * .5, [...new Set(ds)]); ok('sin errores', !p.err.length, p.err); await p.goBack(); await quieto(p); ok('volver recupera el encuadre', Math.abs((await p.evaluate(() => desvelo.mapa.camara.dist)) - ds[0]) < 1); ok('foco en el pin', (await p.evaluate(() => document.activeElement.dataset.foco)) === 'p:riviera', await p.evaluate(() => document.activeElement.outerHTML.slice(0, 90))); console.log('   vuelo', ds.length, 'muestras', ds[0], '→', ds[ds.length - 1]);
+};

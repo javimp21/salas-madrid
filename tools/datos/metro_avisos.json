@@ -1,0 +1,130 @@
+{
+ "nota": "Avisos leídos a mano en las páginas oficiales. «desde» y «hasta» son noches de servicio, ambas incluidas. Un aviso nuevo del CRTM que no esté aquí se muestra sin interpretar.",
+ "consultado": "2026-12-25",
+ "horario": "00_intervalos-invierno_26-27a.pdf",
+ "avisos": [
+  {
+   "id": "l10-cuzco-nnmm",
+   "texto": "Línea 10 cortada entre Cuzco y Nuevos Ministerios por obras.",
+   "url": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-metro/28_03_2026-suspension-obras-metro-l10-cuzco-nuevos-ministerios/",
+   "desde": "2026-03-28",
+   "hasta": "2027-01-11",
+   "lineas": [
+    "10"
+   ],
+   "entre": [
+    "CUZCO",
+    "SANTIAGO BERNABEU",
+    "NUEVOS MINISTERIOS"
+   ],
+   "corte": true
+  },
+  {
+   "id": "l10-bernabeu",
+   "texto": "Santiago Bernabéu sin parada por obras; reapertura prevista a finales del primer trimestre de 2027.",
+   "url": "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-metro/28_03_2026-suspension-obras-metro-l10-cuzco-nuevos-ministerios/",
+   "desde": "2026-03-28",
+   "hasta": "2027-03-31",
+   "lineas": [
+    "10"
+   ],
+   "en": [
+    "SANTIAGO BERNABEU"
+   ],
+   "corte": true
+  },
+  {
+   "id": "l6-navidad",
+   "texto": "Línea 6 cortada entre Ciudad Universitaria y Plaza Elíptica por obras, con autobús gratuito.",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/",
+   "desde": "2026-12-26",
+   "hasta": "2027-01-04",
+   "lineas": [
+    "6"
+   ],
+   "entre": [
+    "CIUDAD UNIVERSITARIA",
+    "MONCLOA",
+    "ARGÜELLES",
+    "PRINCIPE PIO",
+    "PUERTA DEL ANGEL",
+    "ALTO DE EXTREMADURA",
+    "LUCERO",
+    "LAGUNA",
+    "CARPETANA",
+    "OPORTO",
+    "OPAÑEL",
+    "PLAZA ELIPTICA"
+   ],
+   "corte": true
+  },
+  {
+   "id": "l6-resto",
+   "texto": "La línea 6 circula partida estos días: el horario habitual no vale.",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/",
+   "desde": "2026-12-26",
+   "hasta": "2027-01-04",
+   "lineas": [
+    "6"
+   ],
+   "incierto": true
+  },
+  {
+   "id": "sol-campanadas",
+   "texto": "La estación de Sol cierra en franjas de gran afluencia los días 30 y 31.",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/",
+   "desde": "2026-12-30",
+   "hasta": "2026-12-31",
+   "en": [
+    "SOL"
+   ],
+   "incierto": true
+  },
+  {
+   "id": "nochebuena-2026",
+   "texto": "En Nochebuena Metro acaba a las 22:00 y las bocas cierran a las 21:30.",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/",
+   "desde": "2026-12-24",
+   "hasta": "2026-12-24",
+   "lineas": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "R"
+   ],
+   "incierto": true
+  },
+  {
+   "id": "nochevieja-2026",
+   "texto": "En Nochevieja cambia el horario de Metro y el CRTM no concreta la hora de cierre.",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "lineas": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "R"
+   ],
+   "incierto": true
+  }
+ ]
+}

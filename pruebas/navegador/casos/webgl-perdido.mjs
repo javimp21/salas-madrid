@@ -1,0 +1,5 @@
+export default async ({ abrir, ok, quieto }) => {
+  // Pérdida real del contexto WebGL en la ciudad y dentro de una sala
+  const p = await abrir('', 1000, 620); await p.evaluate(() => { const c = document.querySelector('#lienzo'); (c.getContext('webgl2')).getExtension('WEBGL_lose_context').loseContext(); }); await p.waitForTimeout(2500); await p.screenshot({ path: 'webgl-perdido-l1.png' }); ok('plano de respaldo con pines', await p.locator('.pin:visible').count() > 3); ok('reloj sigue', await p.locator('#reloj').isVisible()); await p.click('#b-metro'); await p.waitForTimeout(600); await p.screenshot({ path: 'webgl-perdido-l2.png' });
+  const q = await abrir('?sala=clamores&dentro=1', 1000, 620); await q.evaluate(() => { const c = [...document.querySelectorAll('#escena canvas')].find((c) => c.getContext('webgl2')); c.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext(); }); await q.waitForTimeout(2500); await q.screenshot({ path: 'webgl-perdido-l3.png' }); ok('interior en CSS 3D', await q.locator('.css3d').count() > 0); console.log('   ', p.err.slice(0, 3), q.err.slice(0, 3));
+};

@@ -1,0 +1,5 @@
+export default async ({ abrir, ok, quieto }) => {
+  const p = await abrir('', 760, 520, { real: true, reloj: '2026-12-25T20:00:00Z' }); await p.click('#m-360'); await quieto(p); const r = () => p.evaluate(() => desvelo.mapa.camara.rumbo); const a = await r();
+  let dados = 0; for (let i = 0; i < 9 && Math.abs((await r()) - a) < 360; i++) { const cajas = (await Promise.all((await p.locator('.pin:visible').all()).map((l) => l.boundingBox()))).filter(Boolean).sort((m, n) => m.x - n.x); const q = cajas[0]; const x = q ? q.x + q.width / 2 : 120, y = q ? q.y + 14 : 300; if (q) dados++; await p.mouse.move(x, y); await p.mouse.down(); await p.mouse.move(Math.min(755, x + 430), y, { steps: 3 }); await p.mouse.up(); await quieto(p); } console.log('   arrastres desde pin', dados);
+  ok('vuelta completa empezando en pines', Math.abs((await r()) - a) >= 360 && (await p.evaluate(() => document.body.dataset.vista)) === 'mapa' && !/sala=/.test(p.url()), [a, await r(), p.url()]); ok('sin errores', !p.err.length, p.err);
+};

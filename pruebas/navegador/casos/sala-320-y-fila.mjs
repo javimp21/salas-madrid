@@ -1,0 +1,14 @@
+// 320 px en una sala, Arena mirando atrás, caminar por la fila, concierto desde la fila en pestaña nueva
+export default async ({ abrir, ok, quieto }) => {
+  const R = { real: true, reloj: '2026-12-25T20:00:00Z' };
+  const m = await abrir('?sala=sol&dentro=1', 320, 640, { ...R, movil: true }); await m.screenshot({ path: 'sala-320-y-fila-q4.png' });
+  const des = await m.evaluate(() => { const v = [...document.querySelectorAll('#escena button, #cabecera button, #reloj, #panel button')].filter((e) => !e.closest('.papel') && e.offsetParent && getComputedStyle(e).visibility !== 'hidden').map((e) => [e.getAttribute('aria-label') || e.innerText.slice(0, 16), e.getBoundingClientRect()]); const f = v.filter(([, r]) => r.width && (r.left < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1)).map(([n]) => n); const s = []; v.forEach(([a, r], i) => v.slice(i + 1).forEach(([b, q]) => { if (r.width && q.width && Math.min(r.right, q.right) - Math.max(r.left, q.left) > 3 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 3) s.push(`${a}/${b}`); })); return { f, s, ancho: document.documentElement.scrollWidth }; });
+  ok('320 px dentro, sin desbordes ni solapes', !des.f.length && !des.s.length && des.ancho <= 320, des); await m.context().close();
+  const p = await abrir('?sala=arena&dentro=1&zona=berro', 1280, 760, R); const c = () => p.evaluate(() => { const q = desvelo.escena.cam; return [...q.ojo, q.giro].map((v) => +v.toFixed(2)); });
+  const a = await c(); await p.locator('#escena').focus().catch(() => {}); await p.keyboard.down('d'); for (let i = 0; i < 24; i++) { await p.waitForTimeout(500); const q = await c(); if (Math.hypot(q[0] - a[0], q[1] - a[1]) > .5) break; }  await p.keyboard.up('d'); await quieto(p); const b = await c(); ok('camina por la fila sin cambiar de altura', Math.hypot(b[0] - a[0], b[1] - a[1]) > .4 && Math.abs(a[2] - b[2]) < .05, [a, b]);
+  await p.evaluate(() => { desvelo.escena.cam.giro += 180; desvelo.escena.pedir?.(); }); await quieto(p); await p.screenshot({ path: 'sala-320-y-fila-q5.png' });
+  ok('sin errores', !p.err.length, p.err);
+  const u = await p.evaluate(() => { const c = desvelo.datos.porSala.get('arena')[0]; return c.id; });
+  await p.evaluate((id) => desvelo.ir({ concierto: id }), u); await quieto(p); const url = p.url(); ok('el enlace conserva zona y mirada', /zona=/.test(url) && /mirada=/.test(url) && /concierto=/.test(url), url);
+  const q = await abrir(url.split('/').pop(), 1280, 760, R); ok('pestaña nueva: ficha abierta', /Taburete/.test(await q.locator('#panel').innerText())); await q.keyboard.press('Escape'); await quieto(q); ok('al cerrar queda en la fila', (await q.evaluate(() => document.body.dataset.vista)) === 'dentro' && /zona=/.test(q.url()), q.url()); const e = await q.evaluate(() => { const k = desvelo.escena.cam; return k.ojo.map((v) => +v.toFixed(1)); }); ok('misma posición', Math.hypot(e[0] - b[0], e[1] - b[1]) < 1.5, [b, e]);
+};
